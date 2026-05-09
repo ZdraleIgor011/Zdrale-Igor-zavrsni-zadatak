@@ -1,0 +1,14 @@
+{
+  "name": "zdrale-igor-zavrsni-zadatak",
+  "version": "1.0.0",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run",
+    "test:chrome": "cypress run --browser chrome",
+    "report": "cypress run --reporter cypress-mochawesome-reporter"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  }
+}

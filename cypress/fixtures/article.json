@@ -1,0 +1,6 @@
+{
+  "title": "Cypress Test Article",
+  "description": "Article created by Cypress automation",
+  "body": "This is an automated test article body.",
+  "tag": "cypress"
+}
